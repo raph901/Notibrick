@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-salle-faire"
+description = "Enables the salle_faire command without any pre-configured scope."
+commands.allow = ["salle_faire"]
+
+[[permission]]
+identifier = "deny-salle-faire"
+description = "Denies the salle_faire command without any pre-configured scope."
+commands.deny = ["salle_faire"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-projet-page"
+description = "Enables the projet_page command without any pre-configured scope."
+commands.allow = ["projet_page"]
+
+[[permission]]
+identifier = "deny-projet-page"
+description = "Denies the projet_page command without any pre-configured scope."
+commands.deny = ["projet_page"]

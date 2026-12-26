@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-reprendre"
+description = "Enables the reprendre command without any pre-configured scope."
+commands.allow = ["reprendre"]
+
+[[permission]]
+identifier = "deny-reprendre"
+description = "Denies the reprendre command without any pre-configured scope."
+commands.deny = ["reprendre"]

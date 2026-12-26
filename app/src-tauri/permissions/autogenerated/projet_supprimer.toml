@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-projet-supprimer"
+description = "Enables the projet_supprimer command without any pre-configured scope."
+commands.allow = ["projet_supprimer"]
+
+[[permission]]
+identifier = "deny-projet-supprimer"
+description = "Denies the projet_supprimer command without any pre-configured scope."
+commands.deny = ["projet_supprimer"]

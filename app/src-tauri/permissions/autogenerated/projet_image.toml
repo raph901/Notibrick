@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-projet-image"
+description = "Enables the projet_image command without any pre-configured scope."
+commands.allow = ["projet_image"]
+
+[[permission]]
+identifier = "deny-projet-image"
+description = "Denies the projet_image command without any pre-configured scope."
+commands.deny = ["projet_image"]

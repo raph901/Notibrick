@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-salle-fermer"
+description = "Enables the salle_fermer command without any pre-configured scope."
+commands.allow = ["salle_fermer"]
+
+[[permission]]
+identifier = "deny-salle-fermer"
+description = "Denies the salle_fermer command without any pre-configured scope."
+commands.deny = ["salle_fermer"]

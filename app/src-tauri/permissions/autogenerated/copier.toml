@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-copier"
+description = "Enables the copier command without any pre-configured scope."
+commands.allow = ["copier"]
+
+[[permission]]
+identifier = "deny-copier"
+description = "Denies the copier command without any pre-configured scope."
+commands.deny = ["copier"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-claude-montrer"
+description = "Enables the claude_montrer command without any pre-configured scope."
+commands.allow = ["claude_montrer"]
+
+[[permission]]
+identifier = "deny-claude-montrer"
+description = "Denies the claude_montrer command without any pre-configured scope."
+commands.deny = ["claude_montrer"]

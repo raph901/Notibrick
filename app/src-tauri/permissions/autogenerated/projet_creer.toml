@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-projet-creer"
+description = "Enables the projet_creer command without any pre-configured scope."
+commands.allow = ["projet_creer"]
+
+[[permission]]
+identifier = "deny-projet-creer"
+description = "Denies the projet_creer command without any pre-configured scope."
+commands.deny = ["projet_creer"]

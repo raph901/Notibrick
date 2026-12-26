@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-ia-oublier"
+description = "Enables the ia_oublier command without any pre-configured scope."
+commands.allow = ["ia_oublier"]
+
+[[permission]]
+identifier = "deny-ia-oublier"
+description = "Denies the ia_oublier command without any pre-configured scope."
+commands.deny = ["ia_oublier"]

@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-ia-regler"
+description = "Enables the ia_regler command without any pre-configured scope."
+commands.allow = ["ia_regler"]
+
+[[permission]]
+identifier = "deny-ia-regler"
+description = "Denies the ia_regler command without any pre-configured scope."
+commands.deny = ["ia_regler"]

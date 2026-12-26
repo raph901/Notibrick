@@ -1,0 +1,68 @@
+{
+ "$schema": "https://schema.tauri.app/config/2",
+ "productName": "Mes notices 3D",
+ "version": "1.8.1",
+ "identifier": "fr.notices3d.bureau",
+ "build": {
+  "frontendDist": "../dist"
+ },
+ "app": {
+  "withGlobalTauri": true,
+  "windows": [
+   {
+    "label": "main",
+    "title": "Mes notices 3D",
+    "width": 1280,
+    "height": 820,
+    "minWidth": 380,
+    "minHeight": 560,
+    "center": true,
+    "dragDropEnabled": false
+   }
+  ],
+  "security": {
+   "csp": "default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: notices: http://notices.localhost; font-src 'self'; connect-src 'self' ipc: http://ipc.localhost notices: http://notices.localhost",
+   "dangerousDisableAssetCspModification": [
+    "style-src"
+   ]
+  }
+ },
+ "bundle": {
+  "active": true,
+  "targets": [
+   "nsis"
+  ],
+  "icon": [
+   "icons/icon.png",
+   "icons/icon.ico"
+  ],
+  "category": "Utility",
+  "shortDescription": "Notices de construction en 3D, sans Internet",
+  "fileAssociations": [
+   {
+    "ext": [
+     "notice"
+    ],
+    "name": "Notice 3D",
+    "description": "Notice de construction 3D",
+    "role": "Viewer"
+   }
+  ],
+  "windows": {
+   "webviewInstallMode": {
+    "type": "downloadBootstrapper",
+    "silent": true
+   },
+   "nsis": {
+    "installMode": "currentUser",
+    "languages": [
+     "French"
+    ],
+    "displayLanguageSelector": false
+   }
+  },
+  "resources": [
+   "donnees/pieces.bin"
+  ]
+ }
+}

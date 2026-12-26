@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-projet-lancer"
+description = "Enables the projet_lancer command without any pre-configured scope."
+commands.allow = ["projet_lancer"]
+
+[[permission]]
+identifier = "deny-projet-lancer"
+description = "Denies the projet_lancer command without any pre-configured scope."
+commands.deny = ["projet_lancer"]

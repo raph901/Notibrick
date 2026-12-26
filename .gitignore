@@ -1,0 +1,18 @@
+target/
+gen/
+node_modules/
+__pycache__/
+# jamais de notices, de progression ni de clés dans le dépôt
+*.notice
+*.pdf
+ia.json
+branche.json
+mcp.json
+Ma progression*.json
+progression/
+notices/
+projets/
+*.exe
+*.deb
+*.mcpb
+*.zip

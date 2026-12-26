@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-salle-chercher"
+description = "Enables the salle_chercher command without any pre-configured scope."
+commands.allow = ["salle_chercher"]
+
+[[permission]]
+identifier = "deny-salle-chercher"
+description = "Denies the salle_chercher command without any pre-configured scope."
+commands.deny = ["salle_chercher"]

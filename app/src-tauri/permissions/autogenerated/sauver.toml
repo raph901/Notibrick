@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-sauver"
+description = "Enables the sauver command without any pre-configured scope."
+commands.allow = ["sauver"]
+
+[[permission]]
+identifier = "deny-sauver"
+description = "Denies the sauver command without any pre-configured scope."
+commands.deny = ["sauver"]

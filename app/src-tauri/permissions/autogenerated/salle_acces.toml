@@ -1,0 +1,11 @@
+# Automatically generated - DO NOT EDIT!
+
+[[permission]]
+identifier = "allow-salle-acces"
+description = "Enables the salle_acces command without any pre-configured scope."
+commands.allow = ["salle_acces"]
+
+[[permission]]
+identifier = "deny-salle-acces"
+description = "Denies the salle_acces command without any pre-configured scope."
+commands.deny = ["salle_acces"]

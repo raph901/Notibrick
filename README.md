@@ -1,123 +1,166 @@
-# Mes notices 3D
+# Notibrick
 
 **Vos notices de briques, en 3D, étape par étape.** Tournez le modèle, touchez une pièce pour voir où elle se pose, et construisez à plusieurs avec vos téléphones.
 
+Notibrick est le nom du projet. Une fois installée, l'application s'appelle **Mes notices 3D**.
+
 ![Une étape de construction en 3D sur ordinateur](docs/images/ordinateur.png)
 
-## Installer
+## Télécharger
 
-1. Téléchargez **`Mes notices 3D - Windows.zip`** sur la page [Releases](../../releases/latest).
-2. Faites un clic droit sur le ZIP, puis **Extraire tout**.
-3. Ouvrez **`Commencer ici.html`** et suivez le guide.
+### [Aller à la page de téléchargement](../../releases/latest)
 
-Au premier lancement, un petit tutoriel vous montre tout en une minute.
-
-| Système | État |
+| Fichier | Pour qui |
 |---|---|
-| Windows 10 et 11 (64 bits) | Prêt : fichier ZIP |
-| Linux (Debian, Ubuntu, 64 bits) | Prêt : fichier `.deb` |
-| iPhone et Android | Dans le navigateur, en rejoignant une partie ouverte sur l'ordinateur |
-| Mac | Pas encore |
+| `Mes-notices-3D-Windows.exe` | **Windows 10 et 11** (64 bits) |
+| `Mes-notices-3D-Linux.deb` | **Linux** : Debian, Ubuntu et dérivés (64 bits) |
+| `Mes-notices-3D-Claude.mcpb` | Facultatif, sous Windows : relie l'application à Claude |
 
-> **Windows affiche « Windows a protégé votre ordinateur » ?** L'application n'a pas de signature payante. Si vous l'avez bien téléchargée depuis cette page, cliquez sur **Informations complémentaires**, puis **Exécuter quand même**.
+Ne prenez pas « Source code » : c'est pour les développeurs. Il n'y a pas encore de version Mac. Sur iPhone et Android, on rejoint une partie avec le navigateur, sans rien installer.
 
-## Ce que l'application fait
+**Installer sous Windows**
 
-- Elle montre chaque étape en 3D. On tourne, on zoome, on lève une pièce pour voir dessous.
-- Elle rejoue la pose d'une pièce, en avant ou en arrière.
-- Elle aide à préparer les pièces, à noter celles qui manquent et à reconnaître les couleurs proches.
-- Elle garde votre progression toute seule.
-- Elle marche sans Internet, sauf pour transformer une notice papier avec une IA en ligne.
+1. Ouvrez `Mes-notices-3D-Windows.exe` et suivez l'installation.
+2. Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur **Informations complémentaires**, puis **Exécuter quand même**. Ce message apparaît parce que l'application n'a pas de signature payante. Ne le faites que si le fichier vient de cette page.
+3. Ouvrez **Mes notices 3D**. Un tutoriel d'une minute vous montre les gestes.
 
-<img src="docs/images/telephone.png" alt="La même étape sur un téléphone" width="260">
+**Installer sous Linux**
 
-## Quels fichiers ouvrir ?
+```sh
+sudo apt install ./Mes-notices-3D-Linux.deb
+```
 
-| Vous avez | Ce qu'il faut faire | IA nécessaire ? |
+![Le tutoriel du premier lancement](docs/images/tutoriel.png)
+
+## Ce que vous pouvez faire
+
+**Construire**
+
+- Tourner et agrandir chaque étape en 3D.
+- Toucher une pièce pour la lever et voir ce qu'il y a dessous.
+- Avancer ou reculer l'animation de pose d'une pièce, ou de deux gros modules.
+- Comparer votre avancement au modèle fini.
+- Reprendre où vous en étiez : la progression est gardée toute seule.
+
+**Gérer les pièces**
+
+- Préparer et cocher les pièces avant de commencer.
+- Noter les pièces manquantes et voir par quoi les remplacer.
+- Distinguer les couleurs qui se ressemblent.
+- Chercher une pièce avec une photo (encore à l'essai).
+- Démonter le modèle dans le bon ordre.
+
+**Pour le confort**
+
+- Texte plus grand, animations plus lentes, écran qui reste allumé.
+- Un petit dessin pour chaque couleur, utile aux personnes daltoniennes.
+
+**Sur téléphone**
+
+Le modèle prend tout l'écran. Les boutons sont en bas, sous les pouces.
+
+<img src="docs/images/telephone.png" alt="Une étape sur un téléphone tenu droit" width="260">
+
+## Ajouter une notice
+
+Cliquez sur **Ajouter une notice**, puis choisissez votre fichier.
+
+| Votre fichier | IA nécessaire ? | Internet nécessaire ? |
 |---|---|---|
-| Un fichier `.notice` | **Ajouter une notice** | Non |
-| Un modèle Studio (`.io`) ou LDraw (`.ldr`, `.mpd`) | **Ajouter une notice** | Non |
-| Une notice papier en PDF | **Ajouter une notice**, puis votre IA la transforme | Oui |
+| `.notice` | Non | Non |
+| Studio (`.io`) ou LDraw (`.ldr`, `.mpd`) | Non | Non |
+| Notice papier en PDF | Oui | Oui, sauf avec une IA sur votre ordinateur |
 
-## Brancher une IA
+## Brancher une IA pour les PDF
 
-Il en faut une **seulement** pour transformer un PDF en notice 3D. Dans l'application, cliquez sur **Mon IA**, dites ce que vous avez, et suivez les écrans.
+Dans l'application, cliquez sur **Mon IA** et choisissez ce que vous avez. Les écrans vous guident.
 
 ![L'écran Mon IA et ses quatre choix](docs/images/mon-ia.png)
 
-### J'ai un abonnement Claude (le plus simple)
+### J'ai Claude (le plus simple)
 
-Pas de clé à créer.
+Avec un abonnement Claude, sans clé à créer.
 
 1. Installez [l'application Claude](https://claude.ai/download) et connectez-vous.
 2. Ouvrez Mes notices 3D une première fois.
-3. Cliquez sur **Mon IA**, **J'ai Claude**, puis **Installer dans Claude**.
-4. Claude s'ouvre : cliquez sur **Installer**.
-5. Choisissez votre PDF, copiez la demande que l'application prépare, et collez-la dans Claude.
+3. Cliquez sur **Mon IA**, **J'ai Claude**, puis **Installer dans Claude**. Claude s'ouvre : cliquez sur **Installer**.
+4. Fermez Claude complètement, puis rouvrez-le.
+5. Choisissez votre PDF dans Mes notices 3D, copiez la demande préparée, et collez-la dans Claude.
 
-Rien ne s'ouvre ? Dans Claude : **Paramètres**, **Application de bureau**, **Extensions : Gérer**, **Paramètres avancés**, **Installer une extension**. Choisissez le fichier `2 - Brancher Claude.mcpb` du ZIP.
+Claude ne s'ouvre pas ? Téléchargez `Mes-notices-3D-Claude.mcpb`. Dans Claude, ouvrez **Paramètres**, **Application de bureau**, **Extensions : Gérer**, **Paramètres avancés**, **Installer une extension**, et choisissez ce fichier.
 
-### Je veux utiliser une clé (Claude, GPT ou Gemini)
+### Je veux utiliser une clé
 
-Une clé est un code secret qui relie l'application à votre compte. Vous payez à l'usage chez le fournisseur : un abonnement Claude ou ChatGPT ne paie pas une clé.
+Une clé est un code secret qui relie l'application à votre compte. Vous payez à l'usage chez le fournisseur. Un abonnement Claude ou ChatGPT ne paie pas une clé.
 
-| Fournisseur | Créer la clé | Elle commence par |
-|---|---|---|
-| Claude | [platform.claude.com/settings/keys](https://platform.claude.com/settings/keys) | `sk-ant-` |
-| GPT | [platform.openai.com/api-keys](https://platform.openai.com/api-keys) | `sk-` |
-| Gemini | [aistudio.google.com/apikey](https://aistudio.google.com/apikey) | |
+1. Créez votre clé chez [Claude](https://platform.claude.com/settings/keys), [GPT](https://platform.openai.com/api-keys) ou [Gemini](https://aistudio.google.com/apikey).
+2. Dans l'application : **Mon IA**, **Je veux utiliser une clé**, puis collez-la.
+3. Cliquez sur **Vérifier ma clé**.
 
-Copiez la clé, puis dans l'application : **Mon IA**, **Je veux utiliser une clé**, collez-la, et cliquez sur **Vérifier ma clé**.
-
-Votre clé reste sur votre ordinateur. Ne la montrez à personne et ne la mettez jamais sur GitHub.
+Ne montrez votre clé à personne et ne la mettez jamais sur GitHub.
 
 ### Une IA sur mon ordinateur
 
-1. Installez [LM Studio](https://lmstudio.ai/) ou [Ollama](https://ollama.com/download).
-2. Téléchargez un modèle qui voit les images (« Vision »).
-3. Démarrez le serveur : dans LM Studio, **Developer**, puis **Start server**.
-4. Dans l'application : **Mon IA**, **Une IA sur mon ordinateur**, **Chercher mon IA**.
+Gratuit, mais il faut une bonne carte graphique, et le résultat est souvent moins juste.
 
-C'est gratuit, mais il faut une bonne carte graphique, et le résultat est souvent moins juste.
+1. Installez [LM Studio](https://lmstudio.ai/) ou [Ollama](https://ollama.com/download), puis un modèle qui voit les images.
+2. Dans LM Studio, ouvrez **Developer** et activez **Start server**.
+3. Dans l'application : **Mon IA**, **Une IA sur mon ordinateur**, **Chercher mon IA**.
 
-### Claude Code, Codex ou un autre logiciel MCP
+### Un autre logiciel (MCP)
 
-**Mon IA**, puis **Un autre logiciel** : l'application affiche la commande exacte à copier. Le serveur MCP est l'application elle-même, lancée avec `--mcp` (entrée et sortie standard).
+Pour Claude Code, Codex ou un autre logiciel compatible MCP : **Mon IA**, puis **Un autre logiciel**. L'application affiche la commande exacte à copier.
 
-## Avant de transformer un PDF
+## Comment un PDF devient une notice 3D
+
+Plusieurs agents se partagent le travail, et l'application vérifie ce qu'ils font.
+
+1. Un agent lit l'inventaire et les étapes. Un **autre agent** relit chaque page et recompte.
+2. L'application cherche les étapes oubliées, les pièces en trop ou en moins et les couleurs confondues.
+3. Les pièces sont placées avec leur vraie forme, d'après leur référence.
+4. Un agent ne contrôle jamais son propre travail. Une étape difficile demande deux avis.
+5. Le modèle fini passe quatre derniers contrôles.
+
+**À savoir avant de commencer**
 
 - Commencez par une petite notice. Une grande peut prendre des heures et coûter cher.
-- L'IA peut se tromper. Chaque page est lue par deux agents et les étapes difficiles sont contrôlées deux fois, mais des erreurs peuvent rester.
-- Le travail est enregistré au fur et à mesure : s'il s'arrête, il reprend au même endroit.
+- Des erreurs peuvent rester. Vous pouvez demander une correction, étape par étape.
+- Si le travail s'arrête, il reprend au même endroit.
 - N'utilisez que des notices que vous avez le droit d'utiliser.
 
 ## Construire à plusieurs
 
-1. Ouvrez une notice sur l'ordinateur, puis **Outils**, **Construire à plusieurs**.
-2. Vos amis scannent le QR code avec leur téléphone. Ils n'ont rien à installer.
+De 2 à 4 personnes, chacune sur son écran.
+
+1. Ouvrez une notice, puis **Outils**, **Construire à plusieurs**.
+2. Vos amis scannent le QR code avec leur téléphone.
 3. Chacun construit sa partie, puis vous assemblez.
 
-Tous les appareils doivent être sur la même box ou le même Wi-Fi. Si la page reste blanche, acceptez la demande du pare-feu Windows et évitez le Wi-Fi « invité ».
+Tous les appareils doivent être sur la même box ou le même Wi-Fi.
 
 ## Un problème ?
 
 | Problème | Solution |
 |---|---|
-| Claude dit qu'il ne trouve pas `mes-notices-3d` | Fermez Claude complètement, rouvrez-le. Sinon, installez de nouveau l'extension. |
+| Page blanche sur le téléphone | Acceptez la demande du pare-feu Windows. Évitez le Wi-Fi « invité ». |
+| Claude ne trouve pas `mes-notices-3d` | Fermez Claude complètement et rouvrez-le. Sinon, réinstallez l'extension. |
 | « Claude a une ancienne version » | **Mon IA**, puis **Mettre à jour dans Claude**. |
-| « L'IA refuse votre clé » | Copiez la clé de nouveau, en entier. Vérifiez qu'il vous reste du crédit. |
-| L'IA s'est arrêtée | Limite atteinte. Relancez plus tard : elle continue. |
-| Une étape est fausse | Ouvrez le projet, **Changer quelque chose dans une étape**, et décrivez l'erreur. |
+| « L'IA refuse votre clé » | Recopiez la clé en entier et vérifiez votre crédit. |
+| L'IA s'est arrêtée | La limite est atteinte. Relancez plus tard : elle continue. |
+| Une étape est fausse | Ouvrez le projet, puis **Changer quelque chose dans une étape**. |
 
-Sinon, ouvrez une [issue](../../issues) avec une capture d'écran et le numéro de l'étape. Effacez votre clé si elle est visible.
+Toujours bloqué ? Ouvrez une [issue](../../issues) avec une capture et le numéro de l'étape. Cachez votre clé et vos informations personnelles.
 
 ## Vie privée
 
-Rien n'est envoyé sur Internet, sauf si vous branchez une IA en ligne : les pages de la notice choisie partent alors chez elle. Vos notices et votre progression restent sur votre ordinateur.
+- Vos notices et votre progression restent sur votre ordinateur.
+- Avec une IA en ligne, les pages de la notice choisie et vos demandes de correction sont envoyées à cette IA. L'application n'envoie rien d'autre.
+- Votre clé ne part que chez le fournisseur choisi. Windows la garde chiffrée.
+- La construction à plusieurs passe par votre réseau, pas par Internet.
 
 ## Pour les développeurs
 
-Application en Rust avec Tauri 2, affichage avec three.js. Il faut [Rust](https://rustup.rs) et les [outils demandés par Tauri](https://tauri.app/start/prerequisites/).
+Rust et Tauri 2, affichage avec three.js. Il faut [Rust](https://rustup.rs) et les [outils demandés par Tauri](https://tauri.app/start/prerequisites/).
 
 ```sh
 npm i -g @tauri-apps/cli@2
@@ -126,11 +169,11 @@ cargo test --release --lib
 tauri build
 ```
 
-Le détail des fichiers est dans [docs/developper.md](docs/developper.md).
+Le rôle de chaque fichier est expliqué dans [docs/developper.md](docs/developper.md).
 
 ## Merci à
 
-- [LDraw.org](https://www.ldraw.org) : formes des pièces (LDraw Parts Library, CC BY 2.0, fichiers allégés). Auteurs : [`auteurs.txt`](app/src-tauri/donnees/auteurs.txt).
-- [three.js](https://threejs.org) (MIT), [PDF.js](https://mozilla.github.io/pdf.js/) (Apache 2.0), [Tauri](https://tauri.app) (MIT ou Apache 2.0), polices Red Hat (SIL OFL).
+- [LDraw.org](https://www.ldraw.org) pour les formes des pièces : LDraw Parts Library, CC BY 2.0, fichiers allégés. Auteurs dans [`auteurs.txt`](app/src-tauri/donnees/auteurs.txt).
+- [three.js](https://threejs.org) (MIT), [PDF.js](https://mozilla.github.io/pdf.js/) (Apache 2.0), [Tauri](https://tauri.app) (MIT ou Apache 2.0) et les polices Red Hat (SIL OFL).
 
 LEGO® est une marque du groupe LEGO, qui n'approuve ni ne sponsorise ce projet. Studio est un logiciel de BrickLink. Aucune notice officielle n'est fournie ici.
